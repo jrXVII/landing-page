@@ -16,3 +16,31 @@ a {
     color: #e5e7eb;
     text-decoration: none;
 }
+
+.hero {
+    display: flex;
+    background-color: #1f2937;
+}
+
+h1 {
+    color: #f9faf8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+p {
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+button {
+    background-color: #3882f6;
+    color: white;
+    border-radius: 10%;
+}
+
+.hero-image {
+    background-color: #ccc;
+    height: 125px;
+    width: 600px;
+}
